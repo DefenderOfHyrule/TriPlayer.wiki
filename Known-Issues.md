@@ -1,5 +1,3 @@
-## Known Issues
-
 * **Some games/apps crash when TriPlayer is running in the background**
   * This is due to a 2 session limit imposed by the Switch's OS on the 'AudioRenderer' service. As TriPlayer uses 1 session the whole time it is running, only 1 other session is available for other programs to use. If an application attempts to use both sessions an error is thrown. Because of this limit, there is no way around this. Please use the TriPlayer application or overlay to safely stop the sysmodule before launching any troublesome games or applications.
 
