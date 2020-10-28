@@ -8,7 +8,7 @@ The installation process is relatively similar to other homebrew. Simply downloa
     - You should be copying the `atmosphere` and `switch` folders to the location on your SD card which also contains the `atmosphere` and `switch` folders. These folders will be merged automatically. If prompted, overwrite any files necessary.
 4) Done! You may now delete the .zip file and extracted folder from your computer.
 
-## Updating
+## Updating (Manually)
 
 **TriPlayer supports updating within the application. Please only update manually if you have a specific reason as it's more prone to errors!**
 
