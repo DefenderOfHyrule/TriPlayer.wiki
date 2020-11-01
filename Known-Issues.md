@@ -1,3 +1,6 @@
+* **Audio buffers while TriPlayer is scanning my library/while games load**
+  * Unfortunately there's no real way around this (at least that I can see :P). The sysmodule allocates 300KB of memory solely to audio buffers, which should be sufficient to avoid this in most cases. However if the SD card has a slow read speed and/or some process is trying to read a large file, the audio may sometimes buffer. This can be avoided on TriPlayer's launch by disabling 'Scan on Launch' within the application settings, however this may lead to other issues so it's not recommended.
+
 * **Some games/apps crash when TriPlayer is running in the background**
   * This is due to a 2 session limit imposed by the Switch's OS on the 'AudioRenderer' service. As TriPlayer uses 1 session the whole time it is running, only 1 other session is available for other programs to use. If an application attempts to use both sessions an error is thrown. Because of this limit, there is no way around this. Please use the TriPlayer application or overlay to safely stop the sysmodule before launching any troublesome games or applications.
 
