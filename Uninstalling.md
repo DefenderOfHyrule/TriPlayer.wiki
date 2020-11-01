@@ -2,7 +2,7 @@ If you're not a fan of TriPlayer it's super easy to completely remove! Simply de
 
 - `/atmosphere/contents/4200000000000FFF/`
 - `/config/TriPlayer/`
-- `/switch/.overlays/triplayer.ovl`
+- `/switch/.overlays/ovl-TriPlayer.ovl`
 - `/switch/TriPlayer/`
 
 Don't forget to also delete any music from `/music` if needed. Reboot your Switch and TriPlayer should be completely uninstalled from your console.
