@@ -13,13 +13,13 @@ This issue arises when there are files in `/music` that have characters that are
 
 _Windows Users_
 1. Plug your SD card into your computer.
-2. Download [rename.bat](https://github.com/tallbl0nde/TriPlayer/tree/master/Tools/rename.bat) (right click 'Raw' and "Save as...") and place it in the folder containing all your music.
+2. Download [rename.bat](https://github.com/DefenderOfHyrule/TriPlayer/tree/master/Tools/rename.bat) (right click 'Raw' and "Save as...") and place it in the folder containing all your music.
 3. Double click it and confirm you wish to rename any files that are required.
 4. Plug the SD card back in your Switch, launch TriPlayer and you should be good to go! :)
 
 _Mac/Linux Users_
 1. Plug your SD card into your computer.
-2. Download [rename.sh](https://github.com/tallbl0nde/TriPlayer/tree/master/Tools/rename.sh) (right click 'Raw' and "Save as...") and place it in the folder containing all your music.
+2. Download [rename.sh](https://github.com/DefenderOfHyrule/TriPlayer/tree/master/Tools/rename.sh) (right click 'Raw' and "Save as...") and place it in the folder containing all your music.
 3. Open a terminal in the folder and make the script executable by running `chmod +x ./rename.sh`
 4. Run it by specifying the path you wish to operate on (e.g. `./rename.sh .` for the containing folder)
 5. Plug the SD card back in your Switch, launch TriPlayer and you should be good to go! :)
