@@ -6,7 +6,7 @@ Compiling TriPlayer is relatively straightforward:
     - Some of these may not be required, but these are what I have installed
     - `sudo (dkp-)pacman -S devkit-env devkitA64 devkitpro-keyring general-tools libnx switch-bzip2 switch-curl switch-freetype switch-libdrm_nouveau switch-libjpeg-turbo switch-libpng switch-libwebp switch-mbedtls switch-mesa switch-mpg123 switch-sdl2 switch-sdl2_gfx switch-sdl2_image switch-sdl2_ttf switch-tools switch-zlib switch-zziplib`
 3) Clone the repositive recursively:
-    - `git clone --recursive https://github.com/tallbl0nde/TriPlayer.git`
+    - `git clone --recurse-submodules https://github.com/DefenderOfHyrule/TriPlayer.git`
     - This will take a while!
 4) Execute in the root folder:
     - `make -j$(nproc)`
